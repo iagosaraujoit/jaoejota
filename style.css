@@ -1,4 +1,4 @@
-/* Cores e fonte em um só lugar */
+/* Cores em um só lugar */
 :root {
   --preto: #111111;
   --cinza-escuro: #1c1c1c;
@@ -22,6 +22,11 @@ body {
   background-color: var(--preto);
   color: var(--branco);
   line-height: 1.6;
+}
+
+/* Trava a rolagem da página quando a janela está aberta */
+body.travado {
+  overflow: hidden;
 }
 
 a {
@@ -119,16 +124,19 @@ img {
   margin-bottom: 15px;
 }
 
-/* Descrição */
+/* Subtítulo */
 .hero-content h2 {
   font-size: 1.2rem;
   font-weight: 400;
-  margin-bottom: 10px;
 }
 
-.hero-content p {
-  font-size: 1rem;
+/* Tagline abaixo da foto */
+.tagline {
+  text-align: center;
+  padding: 60px 5%;
+  font-size: clamp(1.1rem, 2.5vw, 1.6rem);
   font-weight: 300;
+  letter-spacing: 0.05em;
 }
 
 /* Seções */
@@ -136,11 +144,15 @@ img {
   padding: 100px 5%;
   max-width: 1200px;
   margin: 0 auto;
+  scroll-margin-top: 60px;
 }
 
+/* Seção escura: o fundo ocupa a largura toda, o conteúdo fica centralizado */
 .secao-escura {
   max-width: none;
   background-color: var(--cinza-escuro);
+  padding-left: max(5%, calc((100% - 1200px) / 2));
+  padding-right: max(5%, calc((100% - 1200px) / 2));
 }
 
 .secao-titulo {
@@ -161,32 +173,57 @@ img {
   font-size: 1.1rem;
 }
 
-/* Trabalhos: capítulos */
-.capitulo {
-  margin-top: 80px;
-  padding-top: 40px;
-  border-top: 1px solid #333;
+/* Portfólio */
+.dica {
+  color: var(--cinza-claro);
+  font-size: 0.9rem;
+  margin-bottom: 50px;
 }
 
-.capitulo-numero {
-  color: var(--cinza-claro);
-  font-size: 0.85rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  margin-bottom: 10px;
+.capitulo {
+  margin-bottom: 70px;
+}
+
+.capitulo:last-child {
+  margin-bottom: 0;
 }
 
 .capitulo-titulo {
-  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  font-size: clamp(1.4rem, 3.5vw, 2.2rem);
   font-weight: 400;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
-.capitulo-texto {
-  max-width: 700px;
-  margin-bottom: 40px;
+/* Faixa de fotos com rolagem para o lado */
+.galeria {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 14px;
+  scrollbar-width: thin;
+  scrollbar-color: #555555 transparent;
+}
+
+.galeria img {
+  flex: 0 0 auto;
+  height: 420px;
+  width: auto;
+  max-width: none;
+  scroll-snap-align: start;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.galeria img:hover {
+  opacity: 0.85;
+}
+
+/* Texto escondido: só aparece dentro da janela */
+.capitulo-info {
+  display: none;
 }
 
 .capitulo-texto p {
@@ -195,7 +232,7 @@ img {
 }
 
 .capitulo-texto .capitulo-destaque {
-  font-size: 1.3rem;
+  font-size: 1.15rem;
   color: var(--branco);
 }
 
@@ -204,25 +241,12 @@ img {
   color: var(--cinza-claro);
 }
 
-/* Galeria: colunas que mantêm a proporção de cada foto */
-.galeria {
-  columns: 3 260px;
-  column-gap: 16px;
-}
-
-.galeria img {
-  display: block;
-  width: 100%;
-  margin-bottom: 16px;
-  break-inside: avoid;
-}
-
 /* Créditos */
 .creditos {
   display: grid;
   grid-template-columns: max-content 1fr;
   gap: 6px 24px;
-  margin-top: 30px;
+  margin-top: 24px;
   font-size: 0.9rem;
 }
 
@@ -230,15 +254,69 @@ img {
   color: var(--cinza-claro);
 }
 
-@media (max-width: 700px) {
-  .creditos {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
+/* Janela (modal) */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.92);
+}
 
-  .creditos dd {
-    margin-bottom: 10px;
-  }
+.modal.aberto {
+  display: flex;
+}
+
+.modal-caixa {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+  width: 100%;
+  max-width: 1100px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 30px;
+  background-color: var(--preto);
+}
+
+.modal-fechar {
+  position: absolute;
+  top: 8px;
+  right: 14px;
+  z-index: 1;
+  background: none;
+  border: none;
+  color: var(--branco);
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.modal-foto {
+  width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.modal-titulo {
+  font-size: 1.4rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.modal-texto a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.modal-texto a:hover {
+  color: var(--cinza-claro);
 }
 
 /* Imprensa */
@@ -252,7 +330,7 @@ img {
   justify-content: space-between;
   gap: 10px;
   padding: 20px 0;
-  border-bottom: 1px solid #333;
+  border-bottom: 1px solid #333333;
 }
 
 .veiculo {
@@ -292,7 +370,7 @@ img {
 .rodape {
   padding: 60px 5% 30px 5%;
   text-align: center;
-  border-top: 1px solid #333;
+  border-top: 1px solid #333333;
 }
 
 .rodape-marca h2 {
@@ -302,7 +380,18 @@ img {
 
 .rodape-marca p {
   color: var(--cinza-claro);
-  margin-bottom: 25px;
+  margin-bottom: 15px;
+}
+
+.rodape-instagram {
+  display: inline-block;
+  font-size: 1.6rem;
+  text-decoration: none;
+  margin-bottom: 30px;
+}
+
+.rodape-instagram:hover {
+  color: var(--cinza-claro);
 }
 
 .rodape-links {
@@ -342,5 +431,24 @@ img {
 
   .secao {
     padding: 70px 5%;
+    scroll-margin-top: 90px;
+  }
+
+  .galeria img {
+    height: 300px;
+  }
+
+  .modal-caixa {
+    grid-template-columns: 1fr;
+    padding: 50px 20px 20px 20px;
+  }
+
+  .creditos {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .creditos dd {
+    margin-bottom: 10px;
   }
 }

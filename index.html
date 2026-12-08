@@ -3,17 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jão & Jota | Fotografia & Direção Criativa</title>
+  <title>Jão &amp; Jota | Fotografia &amp; Direção Criativa</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- Menu fixo no topo -->
   <nav class="menu">
-    <a href="#inicio" class="menu-logo">JÃO & JOTA</a>
+    <a href="#inicio" class="menu-logo">JÃO &amp; JOTA</a>
     <ul>
-      <li><a href="#trabalhos">Trabalhos</a></li>
       <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#portfolio">Portfólio</a></li>
       <li><a href="#imprensa">Imprensa</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
@@ -24,30 +25,31 @@
     <img src="imgs/foto-capa.jpg" alt="Jão e Jota">
 
     <div class="hero-content">
-      <h1>JÃO & JOTA</h1>
-      <h2>Fotógrafos & Diretores Criativos</h2>
-      <p>Duas perspectivas, uma única linguagem visual.</p>
+      <h1>JÃO &amp; JOTA</h1>
+      <h2>Fotógrafos &amp; Diretores Criativos</h2>
     </div>
   </header>
 
   <main>
 
-    <!-- 02. Trabalhos selecionados -->
-    <section class="secao" id="trabalhos">
-      <h2 class="secao-titulo">Trabalhos Selecionados</h2>
-      <p class="secao-subtitulo">Portfólio / Projetos</p>
+    <!-- Tagline logo abaixo da foto -->
+    <p class="tagline">Duas perspectivas, uma única linguagem visual.</p>
 
-      <!-- Capítulo 1: São Paulo -->
+    <!-- 03. Sobre -->
+    <section class="secao secao-escura" id="sobre">
+      <h2 class="secao-titulo">Sobre</h2>
+      <p class="texto-largo">Jão e Jota são fotógrafos e diretores criativos que exploram a criação de imagens, a narrativa visual e a cultura contemporânea.</p>
+      <p class="texto-largo">[Texto completo de apresentação dos artistas]</p>
+    </section>
+
+    <!-- 02. Portfólio -->
+    <section class="secao" id="portfolio">
+      <h2 class="secao-titulo">Portfólio</h2>
+      <p class="dica">Deslize para o lado para ver mais fotos. Clique em uma foto para ver o texto e os créditos.</p>
+
+      <!-- São Paulo -->
       <article class="capitulo">
-        <p class="capitulo-numero">Capítulo 01</p>
         <h3 class="capitulo-titulo">São Paulo — O Diabo</h3>
-
-        <div class="capitulo-texto">
-          <p class="capitulo-destaque">Em São Paulo, o Diabo é magnetismo.</p>
-          <p>É a força que aproxima corpos, desperta desejos e cria conexões que não podem ser explicadas racionalmente. Uma presença que atrai, provoca e transforma tudo aquilo que toca.</p>
-          <p>Construído em colaboração com artistas locais, este capítulo investiga como um símbolo universal ganha novos significados quando encontra um território específico. Uma interpretação coletiva atravessada pela intensidade, pela atração e pela energia que faz de São Paulo um território onde tudo parece estar em constante movimento.</p>
-          <p class="capitulo-frase">Porque toda imagem nasce de um lugar. E nenhuma imagem nasce sozinha.</p>
-        </div>
 
         <div class="galeria">
           <img src="imgs/foto-1.jpg" alt="São Paulo — O Diabo, foto 1" loading="lazy">
@@ -61,33 +63,34 @@
           <img src="imgs/foto-9.jpg" alt="São Paulo — O Diabo, foto 9" loading="lazy">
         </div>
 
-        <dl class="creditos">
-          <dt>Fotografia e Direção Criativa</dt>
-          <dd>@jao___jota</dd>
-          <dt>Styling</dt>
-          <dd>@fefigalindo</dd>
-          <dt>Beauty</dt>
-          <dd>@luzcidez @luznopincel</dd>
-          <dt>Casting</dt>
-          <dd>@shirleypitta @peeedro_gomess</dd>
-          <dt>Apoio</dt>
-          <dd>@angelopontess</dd>
-          <dt>Acervo</dt>
-          <dd>@studioelliaskaleb @apartamento03 @luiz_ap03 @carlospenna.design</dd>
-        </dl>
+        <!-- Escondido: só aparece na janela ao clicar na foto -->
+        <div class="capitulo-info">
+          <div class="capitulo-texto">
+            <p class="capitulo-destaque">Em São Paulo, o Diabo é magnetismo.</p>
+            <p>É a força que aproxima corpos, desperta desejos e cria conexões que não podem ser explicadas racionalmente. Uma presença que atrai, provoca e transforma tudo aquilo que toca.</p>
+            <p>Construído em colaboração com artistas locais, este capítulo investiga como um símbolo universal ganha novos significados quando encontra um território específico. Uma interpretação coletiva atravessada pela intensidade, pela atração e pela energia que faz de São Paulo um território onde tudo parece estar em constante movimento.</p>
+            <p class="capitulo-frase">Porque toda imagem nasce de um lugar. E nenhuma imagem nasce sozinha.</p>
+          </div>
+          <dl class="creditos">
+            <dt>Fotografia e Direção Criativa</dt>
+            <dd>@jao___jota</dd>
+            <dt>Styling</dt>
+            <dd>@fefigalindo</dd>
+            <dt>Beauty</dt>
+            <dd>@luzcidez @luznopincel</dd>
+            <dt>Casting</dt>
+            <dd>@shirleypitta @peeedro_gomess</dd>
+            <dt>Apoio</dt>
+            <dd>@angelopontess</dd>
+            <dt>Acervo</dt>
+            <dd>@studioelliaskaleb @apartamento03 @luiz_ap03 @carlospenna.design</dd>
+          </dl>
+        </div>
       </article>
 
-      <!-- Capítulo 2: Belo Horizonte -->
+      <!-- Belo Horizonte -->
       <article class="capitulo">
-        <p class="capitulo-numero">Capítulo 02</p>
         <h3 class="capitulo-titulo">Belo Horizonte — O Louco</h3>
-
-        <div class="capitulo-texto">
-          <p class="capitulo-destaque">Em Belo Horizonte, o Louco é aquilo que se destaca no meio de tudo.</p>
-          <p>É o gesto inesperado, a presença que rompe a paisagem, o corpo que escolhe existir à sua maneira. Não para chamar atenção, mas porque não sabe ser de outra forma.</p>
-          <p>Construído em colaboração com artistas locais, este capítulo investiga como um símbolo universal ganha novos significados quando encontra um território específico. Uma interpretação coletiva atravessada pela autenticidade, pela experimentação e pela beleza de quem encontra potência justamente naquilo que o torna diferente.</p>
-          <p class="capitulo-frase">Porque toda imagem nasce de um lugar. E nenhuma imagem nasce sozinha.</p>
-        </div>
 
         <div class="galeria">
           <img src="imgs/foto-10.jpg" alt="Belo Horizonte — O Louco, foto 1" loading="lazy">
@@ -97,110 +100,11 @@
           <img src="imgs/foto-14.jpg" alt="Belo Horizonte — O Louco, foto 5" loading="lazy">
         </div>
 
-        <dl class="creditos">
-          <dt>Fotografia e Direção Criativa</dt>
-          <dd>@jao___jota</dd>
-          <dt>Beauty</dt>
-          <dd>@raphaveroni</dd>
-          <dt>Styling</dt>
-          <dd>@yasandradea</dd>
-          <dt>Ass. Styling</dt>
-          <dd>@uaifafa @ojoaor_ @vvcttor</dd>
-          <dt>Prod. moda</dt>
-          <dd>@ojoaor_ @labgandra</dd>
-          <dt>Apoio</dt>
-          <dd>@isrealfl</dd>
-          <dt>Casting</dt>
-          <dd>@eucarmu @jrodriguess____</dd>
-          <dt>Acervo</dt>
-          <dd>@retropy_ @malube_brand @gandralab @ajoaooficial @hermeticajoias</dd>
-        </dl>
-      </article>
-
-      <!-- Capítulo 3: Salvador -->
-      <article class="capitulo">
-        <p class="capitulo-numero">Capítulo 03</p>
-        <h3 class="capitulo-titulo">Salvador — O Sol</h3>
-
-        <div class="capitulo-texto">
-          <p class="capitulo-destaque">Em Salvador, o Sol não ilumina apenas. Ele convoca.</p>
-          <p>Convoca corpos, encontros, afetos e caminhos que se cruzam sob a mesma luz.</p>
-          <p>Construído em colaboração com artistas locais, este capítulo investiga como um símbolo universal ganha novos significados quando encontra um território específico. Uma interpretação coletiva, moldada pelo calor, pela presença e pelas histórias que habitam a cidade.</p>
-          <p class="capitulo-frase">Porque toda imagem nasce de um lugar. E nenhuma imagem nasce sozinha.</p>
-        </div>
-
-        <div class="galeria">
-          <img src="imgs/foto-15.jpg" alt="Salvador — O Sol, foto 1" loading="lazy">
-          <img src="imgs/foto-16.jpg" alt="Salvador — O Sol, foto 2" loading="lazy">
-          <img src="imgs/foto-17.jpg" alt="Salvador — O Sol, foto 3" loading="lazy">
-          <img src="imgs/foto-18.jpg" alt="Salvador — O Sol, foto 4" loading="lazy">
-          <img src="imgs/foto-19.jpg" alt="Salvador — O Sol, foto 5" loading="lazy">
-          <img src="imgs/foto-20.jpg" alt="Salvador — O Sol, foto 6" loading="lazy">
-        </div>
-
-        <dl class="creditos">
-          <dt>Fotografia e Direção Criativa</dt>
-          <dd>@jao___jota @mmeneson</dd>
-          <dt>Styling</dt>
-          <dd>@lucaspocahontass</dd>
-          <dt>Casting</dt>
-          <dd>@albertdias @jefviannsil</dd>
-          <dt>Acervo</dt>
-          <dd>@somosdua @pocahstylings</dd>
-        </dl>
-      </article>
-    </section>
-
-    <!-- 03. Sobre -->
-    <section class="secao secao-escura" id="sobre">
-      <h2 class="secao-titulo">Sobre</h2>
-      <p class="texto-largo">Jão e Jota são fotógrafos e diretores criativos que exploram a criação de imagens, a narrativa visual e a cultura contemporânea.</p>
-      <p class="texto-largo">[Texto completo de apresentação dos artistas]</p>
-    </section>
-
-    <!-- 05. Na imprensa -->
-    <section class="secao" id="imprensa">
-      <h2 class="secao-titulo">Na Imprensa</h2>
-      <p class="secao-subtitulo">Publicações / Destaques</p>
-
-      <ul class="lista-imprensa">
-        <li>
-          <span class="veiculo">Nome da publicação</span>
-          <span class="destaque">Título da matéria ou destaque</span>
-        </li>
-        <li>
-          <span class="veiculo">Nome da publicação</span>
-          <span class="destaque">Título da matéria ou destaque</span>
-        </li>
-      </ul>
-    </section>
-
-    <!-- 07. Contato -->
-    <section class="secao secao-escura contato" id="contato">
-      <h2 class="secao-titulo">Vamos criar algo juntos</h2>
-      <a class="botao" href="mailto:jaoejotacontato@gmail.com">jaoejotacontato@gmail.com</a>
-    </section>
-
-  </main>
-
-  <!-- 08. Rodapé -->
-  <footer class="rodape">
-    <div class="rodape-marca">
-      <h2>JÃO & JOTA</h2>
-      <p>Fotografia & Direção Criativa</p>
-    </div>
-
-    <ul class="rodape-links">
-      <li><a href="#trabalhos">Trabalhos Selecionados</a></li>
-      <li><a href="#sobre">Sobre</a></li>
-      <li><a href="#imprensa">Imprensa</a></li>
-      <li><a href="#contato">Contato</a></li>
-      <li><a href="https://www.instagram.com/jao___jota/" target="_blank">Instagram</a></li>
-    </ul>
-
-    <p class="copyright">&copy; Jão & Jota — 2026</p>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+        <div class="capitulo-info">
+          <div class="capitulo-texto">
+            <p class="capitulo-destaque">Em Belo Horizonte, o Louco é aquilo que se destaca no meio de tudo.</p>
+            <p>É o gesto inesperado, a presença que rompe a paisagem, o corpo que escolhe existir à sua maneira. Não para chamar atenção, mas porque não sabe ser de outra forma.</p>
+            <p>Construído em colaboração com artistas locais, este capítulo investiga como um símbolo universal ganha novos significados quando encontra um território específico. Uma interpretação coletiva atravessada pela autenticidade, pela experimentação e pela beleza de quem encontra potência justamente naquilo que o torna diferente.</p>
+            <p class="capitulo-frase">Porque toda imagem nasce de um lugar. E nenhuma imagem nasce sozinha.</p>
+          </div>
+          <dl class="creditos">
