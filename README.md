@@ -2,9 +2,9 @@
 
 Website for **Jão & Jota**, photographers and creative directors.
 
-Exam project for the Web Communication module, MA in Public and Corporate Communication, University of Milan.
+Exam project for the Web Communication course, MA in Public and Corporate Communication, University of Milan.
 
-**Live site:** https://iagosaraujoit.github.io/NOME-DO-REPOSITORIO
+**Live site:** https://iagosaraujoit.github.io/jaoejota/
 
 ## About the project
 
@@ -19,8 +19,8 @@ A single-page portfolio with the following sections:
 
 ## Built with
 
-- HTML5 (semantic tags: `header`, `nav`, `main`, `section`, `article`, `footer`)
-- CSS3 (custom properties, flexbox, grid, media queries)
+- HTML (semantic tags: `header`, `nav`, `main`, `section`, `article`, `footer`)
+- CSS (custom properties, flexbox, grid, media queries)
 - JavaScript (menu behaviour on scroll)
 
 ## Structure
@@ -30,13 +30,13 @@ index.html
 style.css
 script.js
 imgs/
-presentation/    Revealjs presentation (.qmd and .html)
+presentation/
 LICENSE
 ```
 
 ## Author
 
-Iago Silva Araujo, MA COM, class of 2028.
+Iago Silva Araujo, MA COM.
 
 ## Licence
 
