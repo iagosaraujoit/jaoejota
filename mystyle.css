@@ -1,3 +1,10 @@
+/* Cores e fonte em um só lugar */
+:root {
+  --preto: #111111;
+  --cinza-escuro: #1c1c1c;
+  --branco: #ffffff;
+  --cinza-claro: #bbbbbb;
+}
 
 /* Reset básico */
 * {
@@ -6,8 +13,63 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: Arial, sans-serif;
+  background-color: var(--preto);
+  color: var(--branco);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Menu fixo */
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  transition: background-color 0.3s;
+}
+
+.menu.rolou {
+  background-color: rgba(17, 17, 17, 0.95);
+}
+
+.menu-logo {
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+.menu ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.menu ul a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+}
+
+.menu ul a:hover {
+  color: var(--cinza-claro);
 }
 
 /* Capa principal */
@@ -16,7 +78,7 @@ body {
   width: 100%;
   height: 100vh;
   overflow: hidden;
-  background-color: #111;
+  background-color: var(--preto);
 }
 
 /* Foto de fundo */
@@ -27,6 +89,14 @@ body {
   position: absolute;
   top: 0;
   left: 0;
+}
+
+/* Camada escura para o texto ficar legível */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
 }
 
 /* Texto sobre a foto */
@@ -59,4 +129,170 @@ body {
 .hero-content p {
   font-size: 1rem;
   font-weight: 300;
+}
+
+/* Seções */
+.secao {
+  padding: 100px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.secao-escura {
+  max-width: none;
+  background-color: var(--cinza-escuro);
+}
+
+.secao-titulo {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin-bottom: 10px;
+}
+
+.secao-subtitulo {
+  color: var(--cinza-claro);
+  margin-bottom: 40px;
+}
+
+.texto-largo {
+  max-width: 700px;
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+/* Trabalhos: grade que se ajusta à tela */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.cartao-imagem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 5;
+  background-color: var(--cinza-escuro);
+  color: var(--cinza-claro);
+  margin-bottom: 12px;
+}
+
+.cartao-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cartao h3 {
+  font-weight: 400;
+}
+
+.cartao p {
+  color: var(--cinza-claro);
+  font-size: 0.95rem;
+}
+
+/* Imprensa */
+.lista-imprensa {
+  list-style: none;
+}
+
+.lista-imprensa li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 20px 0;
+  border-bottom: 1px solid #333;
+}
+
+.veiculo {
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.destaque {
+  color: var(--cinza-claro);
+}
+
+/* Contato */
+.contato {
+  text-align: center;
+}
+
+.contato .secao-titulo {
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+
+.botao {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 1px solid var(--branco);
+  text-decoration: none;
+  letter-spacing: 0.05em;
+}
+
+.botao:hover {
+  background-color: var(--branco);
+  color: var(--preto);
+}
+
+/* Rodapé */
+.rodape {
+  padding: 60px 5% 30px 5%;
+  text-align: center;
+  border-top: 1px solid #333;
+}
+
+.rodape-marca h2 {
+  font-weight: 400;
+  letter-spacing: 0.1em;
+}
+
+.rodape-marca p {
+  color: var(--cinza-claro);
+  margin-bottom: 25px;
+}
+
+.rodape-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.rodape-links a {
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.rodape-links a:hover {
+  color: var(--cinza-claro);
+}
+
+.copyright {
+  color: var(--cinza-claro);
+  font-size: 0.85rem;
+}
+
+/* Celular */
+@media (max-width: 700px) {
+  .menu {
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 5%;
+  }
+
+  .menu ul {
+    gap: 14px;
+  }
+
+  .secao {
+    padding: 70px 5%;
+  }
 }

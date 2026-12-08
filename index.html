@@ -4,9 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jão & Jota | Fotografia & Direção Criativa</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
+
+  <!-- Menu fixo no topo -->
+  <nav class="menu">
+    <a href="#inicio" class="menu-logo">JÃO & JOTA</a>
+    <ul>
+      <li><a href="#trabalhos">Trabalhos</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#imprensa">Imprensa</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- 01. Hero -->
+  <header class="hero" id="inicio">
     <img src="imgs/foto capa.jpg" alt="Jão e Jota">
 
     <div class="hero-content">
@@ -15,5 +29,85 @@
       <p>Duas perspectivas, uma única linguagem visual.</p>
     </div>
   </header>
+
+  <main>
+
+    <!-- 02. Trabalhos selecionados -->
+    <section class="secao" id="trabalhos">
+      <h2 class="secao-titulo">Trabalhos Selecionados</h2>
+      <p class="secao-subtitulo">Portfólio / Projetos</p>
+
+      <div class="grade">
+        <article class="cartao">
+          <div class="cartao-imagem">Foto 1</div>
+          <h3>Projeto 1</h3>
+          <p>Descrição curta do projeto.</p>
+        </article>
+
+        <article class="cartao">
+          <div class="cartao-imagem">Foto 2</div>
+          <h3>Projeto 2</h3>
+          <p>Descrição curta do projeto.</p>
+        </article>
+
+        <article class="cartao">
+          <div class="cartao-imagem">Foto 3</div>
+          <h3>Projeto 3</h3>
+          <p>Descrição curta do projeto.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03. Sobre -->
+    <section class="secao secao-escura" id="sobre">
+      <h2 class="secao-titulo">Sobre</h2>
+      <p class="texto-largo">Jão e Jota são fotógrafos e diretores criativos que exploram a criação de imagens, a narrativa visual e a cultura contemporânea.</p>
+      <p class="texto-largo">[Texto completo de apresentação dos artistas]</p>
+    </section>
+
+    <!-- 05. Na imprensa -->
+    <section class="secao" id="imprensa">
+      <h2 class="secao-titulo">Na Imprensa</h2>
+      <p class="secao-subtitulo">Publicações / Destaques</p>
+
+      <ul class="lista-imprensa">
+        <li>
+          <span class="veiculo">Nome da publicação</span>
+          <span class="destaque">Título da matéria ou destaque</span>
+        </li>
+        <li>
+          <span class="veiculo">Nome da publicação</span>
+          <span class="destaque">Título da matéria ou destaque</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 07. Contato -->
+    <section class="secao secao-escura contato" id="contato">
+      <h2 class="secao-titulo">Vamos criar algo juntos</h2>
+      <a class="botao" href="mailto:jaoejotacontato@gmail.com">jaoejotacontato@gmail.com</a>
+    </section>
+
+  </main>
+
+  <!-- 08. Rodapé -->
+  <footer class="rodape">
+    <div class="rodape-marca">
+      <h2>JÃO & JOTA</h2>
+      <p>Fotografia & Direção Criativa</p>
+    </div>
+
+    <ul class="rodape-links">
+      <li><a href="#trabalhos">Trabalhos Selecionados</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#imprensa">Imprensa</a></li>
+      <li><a href="#contato">Contato</a></li>
+      <li><a href="https://www.instagram.com/jao___jota/" target="_blank">Instagram</a></li>
+    </ul>
+
+    <p class="copyright">&copy; Jão & Jota — 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
