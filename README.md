@@ -11,9 +11,9 @@ Exam project for the Web Communication course, MA in Public and Corporate Commun
 A single-page portfolio with the following sections:
 
 1. Hero
-2. Selected works
-3. About
-4. Press
+2. About
+3. Selected works
+4. Media
 5. Contact
 6. Footer
 
