@@ -645,4 +645,12 @@ img {
     .faixa-grupo img {
     height: 220px;
   }
+
+    .perfil {
+    grid-template-columns: 1fr;
+  }
+
+  .perfil-foto {
+    max-width: 320px;
+  }
 }
