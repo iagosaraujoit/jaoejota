@@ -19,7 +19,7 @@ html {
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Inter', Arial, sans-serif;
   background-color: var(--preto);
   color: var(--branco);
   line-height: 1.6;
