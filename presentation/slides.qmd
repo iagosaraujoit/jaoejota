@@ -1,0 +1,45 @@
+---
+title: "Jão & Jota"
+subtitle: "A portfolio website for two photographers and creative directors"
+author: "Iago Silva Araujo"
+date: "December 2026"
+format:
+  revealjs:
+    theme: dark
+    embed-resources: true
+---
+
+## The project
+
+- A one-page portfolio for Jão & Jota, photographers and creative directors
+- Built with HTML, CSS and a little JavaScript
+- Live at iagosaraujoit.github.io/jaoejota
+
+## Structure of the page
+
+- `header`: hero image with the names
+- `nav`: fixed menu
+- `main`: About, photo strip, Portfolio, Media, Contact
+- `footer`: Instagram link and navigation
+
+## Design choices
+
+- Dark palette, colours defined once in `:root`
+- One shared side margin for all sections
+- Responsive: `flex`, `grid`, `clamp()` and `@media`
+
+## Features
+
+- "Saiba mais" opens and closes with `<details>`, without JavaScript
+- Photo strip that scrolls on its own with a CSS animation
+- Portfolio photos open a window with text and credits (JavaScript)
+- Instagram posts embedded with `<iframe>`
+
+## Workflow
+
+- Git: `pull`, `add`, `commit`, `push`
+- GitHub Pages publishes the site
+
+## What I learned
+
+- (write here, in your own words)
