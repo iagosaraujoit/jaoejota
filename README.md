@@ -8,20 +8,24 @@ Exam project for the Web Communication course, MA in Public and Corporate Commun
 
 ## About the project
 
-A single-page portfolio with the following sections:
+A single-page portfolio.
+
+Sections:
 
 1. Hero
 2. About
-3. Selected works
-4. Media
-5. Contact
-6. Footer
+3. Photo strip
+4. Portfolio (projects with photo galleries)
+5. Media
+6. Contact
+7. Footer
 
 ## Built with
 
-- HTML (semantic tags: `header`, `nav`, `main`, `section`, `article`, `footer`)
+- HTML (semantic tags: `header`, `nav`, `main`, `section`, `article`, `footer`, `details`)
 - CSS (custom properties, flexbox, grid, media queries)
-- JavaScript (menu behaviour on scroll)
+- JavaScript (menu on scroll, photo window with credits, photo strip)
+- Embedded Instagram posts (`iframe`)
 
 ## Structure
 
