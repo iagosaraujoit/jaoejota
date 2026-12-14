@@ -413,7 +413,12 @@ img {
 /* Credits with names only (no role): a single column */
 .credits-list {
   grid-template-columns: 1fr;
-  gap: 4px;
+  gap: 0;
+  list-style: none;
+}
+
+.credits-list li {
+  margin-bottom: 4px;
 }
 
 /* Window (modal) */
