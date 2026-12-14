@@ -1,7 +1,10 @@
 ---
 title: "Jão & Jota"
+
 subtitle: "Photographers & Creative Directors<br>Portfolio website"
+
 author: "Iago Silva Araujo"
+
 institute: "Final Exam for Web Communication"
 format:
   revealjs:
@@ -61,7 +64,7 @@ format:
 - `main`: About, Photo Strip, Portfolio, Media and Contact.
 - `footer`: Instagram link and navigation.
 
-## Design choices — Visual identity & Layout {.s80}
+## Design choices - Visual identity & Layout {.s80}
 
 - **Dark palette:** all colours defined centrally in `:root` for consistency and easy maintenance.
 
@@ -73,7 +76,7 @@ format:
 
 - **Responsive design:** `flex`, `grid`, `clamp()` and `@media` queries adapt the layout to different screen sizes.
 
-## Design choices — Content & User experience {.s90}
+## Design choices - Content & User experience {.s90}
 
 - **Image-focused presentation:** balances photography with context about the duo, their work and creative process.
 
@@ -85,7 +88,7 @@ format:
 
 - **Mobile optimisation:** adjustments ensure readability, smooth navigation and consistency across devices.
 
-## Features — Interactions & Navigation {.s90}
+## Features - Interactions & Navigation {.s90}
 
 - **Expandable sections:** HTML `<details>` and `<summary>` elements let visitors open and close extra content without JavaScript.
 
@@ -95,7 +98,7 @@ format:
 
 - **Instagram embeds:** `<iframe>` integration lets visitors view and interact with social media content directly on the site.
 
-## Workflow — Development process {.s90}
+## Workflow - Development process {.s90}
 
 1. **Planning:** drafted a document with the texts, content and structural elements for the website.
 
@@ -105,7 +108,7 @@ format:
 
 4. **Version control:** used Git throughout, following the `pull`, `add`, `commit` and `push` workflow after each update.
 
-## Workflow — Optimisation & Publishing {.s90}
+## Workflow - Optimisation & Publishing {.s90}
 
 5. **Image optimisation:** resized and compressed the photographs using PowerShell, as the original files were too large and slowed loading times, particularly on mobile devices.
 
@@ -115,7 +118,7 @@ format:
 
 8. **Documentation:** prepared this presentation to explain the design choices, features and development process.
 
-## Use of AI — Research & Development {.s80}
+## Use of AI - Research & Development {.s80}
 
 - **Code troubleshooting:** ChatGPT and Claude helped identify and solve coding issues whenever elements or features did not work as expected (Git, Powershell, Quarto).
 
@@ -127,7 +130,7 @@ format:
 
 - **Code optimisation:** assisted with image resizing and compression for smoother performance on mobile.
 
-## Examples of AI prompts — Development {.s100}
+## Examples of AI prompts - Development {.s100}
 
 - "How can I easily resize and compress images using PowerShell to improve website performance on mobile devices?"
 
@@ -137,7 +140,7 @@ format:
 
 - "How can I create expandable 'Learn more' sections that open and close when clicked?"
 
-## Examples of AI prompts — Features & Research {.s100}
+## Examples of AI prompts - Features & Research {.s100}
 
 - "How can I implement a pop-up window that displays additional project information, descriptions and credits when clicking on portfolio images?"
 
@@ -149,7 +152,7 @@ format:
 
 - **Alignment:** sections started at different margins, so I used one shared rule for all of them.
 
-## Code example — expandable text {.s90}
+## Code example - expandable text {.s90}
 
 ```html
 <details class="read-more">
@@ -160,7 +163,7 @@ format:
 
 The browser opens and closes the content by itself, with no JavaScript.
 
-## Code example — colours in one place {.s90}
+## Code example - colours in one place {.s90}
 
 ```css
 :root {
