@@ -65,102 +65,39 @@ document.addEventListener('keydown', function (event) {
   }
 });
 
-// Photo strip: moves by itself, but can also be dragged with the mouse or finger
+// Photo strip: moves by itself, and stops while the visitor is using it
 const strip = document.querySelector('.photo-strip');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let paused = false;
 
-if (strip && !reducedMotion) {
-  const speed = 40;        // pixels per second (bigger = faster)
-  let position = 0;        // current position, can hold decimals
-  let lastTime = null;
-  let isDragging = false;
-  let startX = 0;
-  let startScroll = 0;
-  let pausedUntil = 0;     // while the clock is before this value, the strip does not move
+strip.addEventListener('mouseenter', function () {
+  paused = true;
+});
 
-  function pause(milliseconds) {
-    pausedUntil = performance.now() + milliseconds;
-  }
+strip.addEventListener('mouseleave', function () {
+  paused = false;
+});
 
-  // Runs on every frame of the screen
-  function step(now) {
-    if (lastTime === null) {
-      lastTime = now;
-    }
-    const elapsed = Math.min(now - lastTime, 50);
-    lastTime = now;
+strip.addEventListener('touchstart', function () {
+  paused = true;
+});
 
-    // The photos are duplicated: past the halfway point, jump back to the start
-    const half = strip.scrollWidth / 2;
+strip.addEventListener('touchend', function () {
+  paused = false;
+});
 
-    if (isDragging || now < pausedUntil) {
-      // The person is moving it: just follow their position
-      position = strip.scrollLeft;
-      if (position >= half) {
-        position -= half;
-        strip.scrollLeft = position;
-      }
-    } else {
-      position += speed * elapsed / 1000;
-      if (position >= half) {
-        position -= half;
-      }
-      strip.scrollLeft = position;
-    }
-
-    requestAnimationFrame(step);
-  }
-
-  requestAnimationFrame(step);
-
-  // Mouse: drag the strip
-  strip.addEventListener('pointerdown', function (event) {
-    if (event.pointerType !== 'mouse') {
+// Every 20 milliseconds, move 1 pixel to the right
+if (!reducedMotion) {
+  setInterval(function () {
+    if (paused) {
       return;
     }
-    isDragging = true;
-    startX = event.clientX;
-    startScroll = strip.scrollLeft;
-    strip.classList.add('dragging');
-    strip.setPointerCapture(event.pointerId);
-  });
 
-  strip.addEventListener('pointermove', function (event) {
-    if (isDragging) {
-      strip.scrollLeft = startScroll - (event.clientX - startX);
+    strip.scrollLeft += 1;
+
+    // The photos are written twice: after the first copy, go back to the start
+    if (strip.scrollLeft >= strip.scrollWidth / 2) {
+      strip.scrollLeft = 0;
     }
-  });
-
-  function release() {
-    if (!isDragging) {
-      return;
-    }
-    isDragging = false;
-    strip.classList.remove('dragging');
-    pause(2500);
-  }
-
-  strip.addEventListener('pointerup', release);
-  strip.addEventListener('pointercancel', release);
-
-  // Finger on a phone: the browser scrolls by itself, we only pause the movement
-  strip.addEventListener('touchstart', function () {
-    pause(60000);
-  }, { passive: true });
-
-  strip.addEventListener('touchend', function () {
-    pause(2500);
-  });
-
-  // Touchpad or Shift + mouse wheel
-  strip.addEventListener('wheel', function (event) {
-    if (event.shiftKey || Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
-      pause(2500);
-    }
-  }, { passive: true });
-
-  // Stops the browser from "dragging the image" like a file
-  strip.addEventListener('dragstart', function (event) {
-    event.preventDefault();
-  });
+  }, 20);
 }
