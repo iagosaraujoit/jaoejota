@@ -1156,7 +1156,7 @@ margin-right: 0; }
 
 <section id="title-slide" class="quarto-title-block center">
   <h1 class="title">Jão &amp; Jota</h1>
-  <p class="subtitle">A portfolio website for two photographers and creative directors</p>
+  <p class="subtitle">Photographers &amp; creative directors portfolio website</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -1171,8 +1171,8 @@ Iago Silva Araujo
 <section id="the-project" class="slide level2">
 <h2>The project</h2>
 <ul>
-<li>A one-page portfolio for Jão &amp; Jota, photographers and creative directors</li>
-<li>Built with HTML, CSS and a little JavaScript</li>
+<li>A one-page portfolio for Jão &amp; Jota</li>
+<li>Built with HTML, CSS and JavaScript</li>
 <li>Live at iagosaraujoit.github.io/jaoejota</li>
 </ul>
 </section>
@@ -1181,38 +1181,70 @@ Iago Silva Araujo
 <ul>
 <li><code>header</code>: hero image with the names</li>
 <li><code>nav</code>: fixed menu</li>
-<li><code>main</code>: About, photo strip, Portfolio, Media, Contact</li>
+<li><code>main</code>: About, Photo strip, Portfolio, Media, Contact</li>
 <li><code>footer</code>: Instagram link and navigation</li>
 </ul>
 </section>
-<section id="design-choices" class="slide level2">
-<h2>Design choices</h2>
+<section id="design-choices-visual-identity-layout" class="slide level2">
+<h2>Design choices — Visual identity &amp; Layout</h2>
 <ul>
-<li>Dark palette, colours defined once in <code>:root</code></li>
-<li>One shared side margin for all sections</li>
-<li>Responsive: <code>flex</code>, <code>grid</code>, <code>clamp()</code> and <code>@media</code></li>
+<li><p>Dark palette, with all colours defined centrally in <code>:root</code> for consistency and easy maintenance.</p></li>
+<li><p>Clean and minimal aesthetic, allowing images to remain the main focus of the website.</p></li>
+<li><p>One shared side margin across all sections, ensuring visual consistency and alignment.</p></li>
+<li><p>Single-page structure, creating continuity between sections and simplifying navigation.</p></li>
+<li><p>Responsive design using <code>flex</code>, <code>grid</code>, <code>clamp()</code> and <code>@media</code> queries to adapt the layout to different screen sizes.</p></li>
 </ul>
 </section>
-<section id="features" class="slide level2">
-<h2>Features</h2>
+<section id="design-choices-content-user-experience" class="slide level2">
+<h2>Design choices — Content &amp; User experience</h2>
 <ul>
-<li>“Saiba mais” opens and closes with <code>&lt;details&gt;</code>, without JavaScript</li>
-<li>Photo strip that scrolls on its own with a CSS animation</li>
-<li>Portfolio photos open a window with text and credits (JavaScript)</li>
-<li>Instagram posts embedded with <code>&lt;iframe&gt;</code></li>
+<li><p>Image-focused presentation, balanced with contextual information about the duo, their work and the creative process.</p></li>
+<li><p>Long texts initially hidden behind “Learn more” buttons, keeping the interface clean while allowing visitors to explore further.</p></li>
+<li><p>Dedicated credits for collaborators, production teams and other contributors involved in each project.</p></li>
+<li><p>Embedded Instagram content to showcase examples of their work and highlight their presence and relevance in the media.</p></li>
+<li><p>Mobile-specific adjustments to ensure readability, smooth navigation and a consistent visual experience across devices.</p></li>
 </ul>
 </section>
-<section id="workflow" class="slide level2">
-<h2>Workflow</h2>
+<section id="features-interactions-navigation" class="slide level2">
+<h2>Features — Interactions &amp; Navigation</h2>
 <ul>
-<li>Git: <code>pull</code>, <code>add</code>, <code>commit</code>, <code>push</code></li>
-<li>GitHub Pages publishes the site</li>
+<li><p>“Learn more” sections implemented with HTML <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code>, allowing content to expand and collapse without JavaScript.</p></li>
+<li><p>Automatically scrolling photo strip using CSS animations, while remaining manually scrollable. The animation continues even when the cursor hovers over it, ensuring uninterrupted movement.</p></li>
+<li><p>Interactive portfolio gallery: clicking on project images opens a pop-up window displaying additional information, descriptions and credits, implemented with JavaScript.</p></li>
+<li><p>Embedded Instagram posts using <code>&lt;iframe&gt;</code>, allowing visitors to view and interact with social media content directly on the website.</p></li>
 </ul>
 </section>
-<section id="what-i-learned" class="slide level2">
-<h2>What I learned</h2>
+<section id="workflow-development-process" class="slide level2">
+<h2>Workflow — Development process</h2>
 <ul>
-<li>(write here, in your own words)</li>
+<li><p>Initially drafted a document containing all the text, content and structural elements intended for the website.</p></li>
+<li><p>Created a GitHub repository, organising the necessary files and folders to establish the project structure.</p></li>
+<li><p>Gradually developed the website by writing the code, implementing the planned features and adding the required content.</p></li>
+<li><p>Resized and compressed photographs using PowerShell, as the original files were too large and negatively affected loading times, particularly on mobile devices.</p></li>
+<li><p>Used Git for version control throughout development, following the <code>pull</code>, <code>add</code>, <code>commit</code> and <code>push</code> workflow after each update.</p></li>
+<li><p>Published the website through GitHub Pages, making it accessible online.</p></li>
+<li><p>Finally, prepared this presentation to document the design choices, features and development process.</p></li>
+</ul>
+</section>
+<section id="use-of-ai-research-development" class="slide level2">
+<h2>Use of AI — Research &amp; Development</h2>
+<ul>
+<li><p><strong>Code troubleshooting:</strong> ChatGPT and Claude were used to identify and solve coding issues whenever certain website elements or features were not working as expected.</p></li>
+<li><p><strong>Feature development:</strong> AI tools helped implement features introduced in earlier classes, which I had missed due to my late arrival, as well as functionalities I wanted to explore beyond what I remembered learning in class.</p></li>
+<li><p><strong>Creative implementation:</strong> AI assistance helped translate my own ideas into working code, such as the automatically scrolling photo strip, interactive portfolio pop-ups and expandable “Learn more” sections.</p></li>
+<li><p><strong>Online research:</strong> Used to identify online articles, publications and media coverage mentioning Jão &amp; Jota, gathering references and contextual information for the website.</p></li>
+<li><p><strong>Code optimisation:</strong> Assisted with practical solutions to improve website performance, particularly image resizing and compression for better loading times on mobile devices.</p></li>
+</ul>
+</section>
+<section id="examples-of-ai-prompts" class="slide level2">
+<h2>Examples of AI prompts</h2>
+<ul>
+<li><p>“How can I easily resize and compress images using PowerShell to improve website performance on mobile devices?”</p></li>
+<li><p>“How can I create an automatically scrolling photo strip using HTML and CSS?”</p></li>
+<li><p>“What JavaScript code or configuration is needed to make Instagram embeds work correctly on this website?”</p></li>
+<li><p>“How can I create expandable ‘Learn more’ sections that open and close when clicked?”</p></li>
+<li><p>“How can I implement a pop-up window that displays additional project information, descriptions and credits when clicking on portfolio images?”</p></li>
+<li><p>“Find online articles and publications that mention or feature Jão &amp; Jota.”</p></li>
 </ul>
 
 </section>

@@ -1,6 +1,6 @@
 ---
 title: "Jão & Jota"
-subtitle: "A portfolio website for two photographers and creative directors"
+subtitle: "Photographers & creative directors portfolio website"
 author: "Iago Silva Araujo"
 date: "December 2026"
 format:
@@ -11,35 +11,90 @@ format:
 
 ## The project
 
-- A one-page portfolio for Jão & Jota, photographers and creative directors
-- Built with HTML, CSS and a little JavaScript
+- A one-page portfolio for Jão & Jota 
+- Built with HTML, CSS and JavaScript
 - Live at iagosaraujoit.github.io/jaoejota
 
 ## Structure of the page
 
 - `header`: hero image with the names
 - `nav`: fixed menu
-- `main`: About, photo strip, Portfolio, Media, Contact
+- `main`: About, Photo strip, Portfolio, Media, Contact
 - `footer`: Instagram link and navigation
 
-## Design choices
+## Design choices — Visual identity & Layout
 
-- Dark palette, colours defined once in `:root`
-- One shared side margin for all sections
-- Responsive: `flex`, `grid`, `clamp()` and `@media`
+- Dark palette, with all colours defined centrally in `:root` for consistency and easy maintenance.
 
-## Features
+- Clean and minimal aesthetic, allowing images to remain the main focus of the website.
 
-- "Saiba mais" opens and closes with `<details>`, without JavaScript
-- Photo strip that scrolls on its own with a CSS animation
-- Portfolio photos open a window with text and credits (JavaScript)
-- Instagram posts embedded with `<iframe>`
+- One shared side margin across all sections, ensuring visual consistency and alignment.
 
-## Workflow
+- Single-page structure, creating continuity between sections and simplifying navigation.
 
-- Git: `pull`, `add`, `commit`, `push`
-- GitHub Pages publishes the site
+- Responsive design using `flex`, `grid`, `clamp()` and `@media` queries to adapt the layout to different screen sizes.
 
-## What I learned
+## Design choices — Content & User experience
 
-- (write here, in your own words)
+- Image-focused presentation, balanced with contextual information about the duo, their work and the creative process.
+
+- Long texts initially hidden behind "Learn more" buttons, keeping the interface clean while allowing visitors to explore further.
+
+- Dedicated credits for collaborators, production teams and other contributors involved in each project.
+
+- Embedded Instagram content to showcase examples of their work and highlight their presence and relevance in the media.
+
+- Mobile-specific adjustments to ensure readability, smooth navigation and a consistent visual experience across devices.
+
+## Features — Interactions & Navigation
+
+- "Learn more" sections implemented with HTML `<details>` and `<summary>`, allowing content to expand and collapse without JavaScript.
+
+- Automatically scrolling photo strip using CSS animations, while remaining manually scrollable. The animation continues even when the cursor hovers over it, ensuring uninterrupted movement.
+
+- Interactive portfolio gallery: clicking on project images opens a pop-up window displaying additional information, descriptions and credits, implemented with JavaScript.
+
+- Embedded Instagram posts using `<iframe>`, allowing visitors to view and interact with social media content directly on the website.
+
+## Workflow — Development process
+
+- Initially drafted a document containing all the text, content and structural elements intended for the website.
+
+- Created a GitHub repository, organising the necessary files and folders to establish the project structure.
+
+- Gradually developed the website by writing the code, implementing the planned features and adding the required content.
+
+- Resized and compressed photographs using PowerShell, as the original files were too large and negatively affected loading times, particularly on mobile devices.
+
+- Used Git for version control throughout development, following the `pull`, `add`, `commit` and `push` workflow after each update.
+
+- Published the website through GitHub Pages, making it accessible online.
+
+- Finally, prepared this presentation to document the design choices, features and development process.
+
+
+## Use of AI — Research & Development
+
+- **Code troubleshooting:** ChatGPT and Claude were used to identify and solve coding issues whenever certain website elements or features were not working as expected.
+
+- **Feature development:** AI tools helped implement features introduced in earlier classes, which I had missed due to my late arrival, as well as functionalities I wanted to explore beyond what I remembered learning in class.
+
+- **Creative implementation:** AI assistance helped translate my own ideas into working code, such as the automatically scrolling photo strip, interactive portfolio pop-ups and expandable "Learn more" sections.
+
+- **Online research:** Used to identify online articles, publications and media coverage mentioning Jão & Jota, gathering references and contextual information for the website.
+
+- **Code optimisation:** Assisted with practical solutions to improve website performance, particularly image resizing and compression for better loading times on mobile devices.
+
+## Examples of AI prompts
+
+- "How can I easily resize and compress images using PowerShell to improve website performance on mobile devices?"
+
+- "How can I create an automatically scrolling photo strip using HTML and CSS?"
+
+- "What JavaScript code or configuration is needed to make Instagram embeds work correctly on this website?"
+
+- "How can I create expandable 'Learn more' sections that open and close when clicked?"
+
+- "How can I implement a pop-up window that displays additional project information, descriptions and credits when clicking on portfolio images?"
+
+- "Find online articles and publications that mention or feature Jão & Jota."
