@@ -49,6 +49,7 @@ format:
 
 - A one-page portfolio website for Jão & Jota.
 - Built with HTML, CSS and JavaScript.
+- Photos and texts provided by Jão & Jota, used with their permission.
 - Published through GitHub Pages.
 
 **Live website:** [iagosaraujoit.github.io/jaoejota](https://iagosaraujoit.github.io/jaoejota)
@@ -88,9 +89,9 @@ format:
 
 - **Expandable sections:** HTML `<details>` and `<summary>` elements let visitors open and close extra content without JavaScript.
 
-- **Automatic photo strip:** CSS animations create a continuously scrolling strip that can still be scrolled manually.
+- **Automatic photo strip:** JavaScript moves the strip slowly by itself, and visitors can also drag it with the mouse or swipe it on a phone.
 
-- **Interactive portfolio:** clicking a project image opens a pop-up with descriptions and credits, built with JavaScript.
+- **Interactive portfolio:** clicking a project image opens a pop-up with the description and credits, built with JavaScript. Instagram handles become links automatically.
 
 - **Instagram embeds:** `<iframe>` integration lets visitors view and interact with social media content directly on the site.
 
@@ -98,7 +99,7 @@ format:
 
 1. **Planning:** drafted a document with the texts, content and structural elements for the website.
 
-2. **Repository:** created a GitHub repository and organised the necessary files and folders.
+2. **Repository:** created a GitHub repository and organised the necessary files and folders, including a README and an MIT licence.
 
 3. **Development:** gradually wrote the code, implemented the planned features and added the content.
 
@@ -116,7 +117,7 @@ format:
 
 ## Use of AI — Research & Development {.s80}
 
-- **Code troubleshooting:** ChatGPT and Claude helped identify and solve coding issues whenever elements or features did not work as expected.
+- **Code troubleshooting:** ChatGPT and Claude helped identify and solve coding issues whenever elements or features did not work as expected (Git, Powershell, Quarto).
 
 - **Feature development:** AI tools assisted with features introduced in earlier classes, which I missed due to my late arrival, as well as functionalities beyond what I remembered from class.
 
@@ -142,6 +143,39 @@ format:
 
 - "Find online publications that mention or feature Jão & Jota."
 
+## Challenges and solutions {.s90}
+
+- **Heavy photographs:** the site was slow on mobile, so I resized and compressed the images.
+
+- **Alignment:** sections started at different margins, so I used one shared rule for all of them.
+
+## Code example — expandable text {.s90}
+
+```html
+<details class="read-more">
+  <summary>Saiba mais</summary>
+  <div class="read-more-content">...</div>
+</details>
+```
+
+The browser opens and closes the content by itself, with no JavaScript.
+
+## Code example — colours in one place {.s90}
+
+```css
+:root {
+  --black: #111111;
+  --white: #ffffff;
+}
+
+body {
+  background-color: var(--black);
+  color: var(--white);
+}
+```
+
+Changing one value changes the whole site.
+
 ## What I learned {.s100}
 
 - How to structure and develop a complete website using HTML, CSS and JavaScript.
@@ -153,3 +187,8 @@ format:
 - How to use Git and GitHub Pages to manage and publish a web project.
 
 - How to use AI tools as support for problem-solving, research and learning new development techniques.
+
+## Links {.s100}
+
+- Website: [iagosaraujoit.github.io/jaoejota](https://iagosaraujoit.github.io/jaoejota)
+- Repository: [github.com/iagosaraujoit/jaoejota](https://github.com/iagosaraujoit/jaoejota)
