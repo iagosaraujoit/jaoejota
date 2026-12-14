@@ -37,6 +37,9 @@ imgs/
 presentation/
 LICENSE
 ```
+## Use of AI
+
+AI tools (ChatGPT and Claude) were used as support during development, mainly for code troubleshooting, implementing features such as the photo strip, portfolio pop-ups and expandable sections, optimising images, and researching media coverage. All content, design decisions and final code were reviewed and approved by the author.
 
 ## Author
 
