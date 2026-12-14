@@ -64,3 +64,14 @@ document.addEventListener('keydown', function (evento) {
     fecharModal();
   }
 });
+// Territórios: botão "Saiba mais" que mostra e esconde o texto
+const botaoTerritorios = document.querySelector('.saiba-mais');
+const textoTerritorios = document.querySelector('.territorios-info');
+
+botaoTerritorios.addEventListener('click', function () {
+  const estavaEscondido = textoTerritorios.hidden;
+
+  textoTerritorios.hidden = !estavaEscondido;
+  botaoTerritorios.textContent = estavaEscondido ? 'Mostrar menos' : 'Saiba mais';
+  botaoTerritorios.setAttribute('aria-expanded', estavaEscondido);
+});
