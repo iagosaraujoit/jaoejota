@@ -19,7 +19,7 @@ const botaoFechar = modal.querySelector('.modal-fechar');
 // Transforma cada @usuario em um link para o Instagram
 function linkarInstagram(html) {
   return html.replace(
-    /@([\w.]+)/g,
+       /@([\w.]*\w)/g,
     '<a href="https://www.instagram.com/$1/" target="_blank" rel="noopener">@$1</a>'
   );
 }
@@ -63,15 +63,4 @@ document.addEventListener('keydown', function (evento) {
   if (evento.key === 'Escape') {
     fecharModal();
   }
-});
-// Territórios: botão "Saiba mais" que mostra e esconde o texto
-const botaoTerritorios = document.querySelector('.saiba-mais');
-const textoTerritorios = document.querySelector('.territorios-info');
-
-botaoTerritorios.addEventListener('click', function () {
-  const estavaEscondido = textoTerritorios.hidden;
-
-  textoTerritorios.hidden = !estavaEscondido;
-  botaoTerritorios.textContent = estavaEscondido ? 'Mostrar menos' : 'Saiba mais';
-  botaoTerritorios.setAttribute('aria-expanded', estavaEscondido);
 });
