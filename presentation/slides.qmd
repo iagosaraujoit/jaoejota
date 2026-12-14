@@ -1,9 +1,8 @@
-
 ---
 title: "Jão & Jota"
-subtitle: "Photographers & creative directors portfolio website"
+subtitle: "Photographers & Creative Directors<br>Portfolio website"
 author: "Iago Silva Araujo"
-date: "December 2026"
+institute: "Final Exam for Web Communication"
 format:
   revealjs:
     theme: dark
@@ -11,90 +10,123 @@ format:
     width: 1280
     height: 720
     slide-number: true
+    mainfont: Inter
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <style>
+          :root {
+            --r-main-font: 'Inter', sans-serif;
+            --r-heading-font: 'Inter', sans-serif;
+          }
+          .reveal, .reveal h1, .reveal h2, .reveal h3, .reveal .slide-number {
+            font-family: 'Inter', sans-serif;
+          }
+          .reveal h2 { font-weight: 700; margin-bottom: 0.6em; }
+          .reveal .slides section { text-align: left; }
+          .reveal .slides section ul,
+          .reveal .slides section ol { margin-left: 0.2em; }
+          .reveal .slides section li { margin-bottom: 0.55em; line-height: 1.35; }
+          /* slide font sizes */
+          .reveal .slides section.s100 { font-size: 1em; }
+          .reveal .slides section.s90  { font-size: 0.9em; }
+          .reveal .slides section.s80  { font-size: 0.8em; }
+          /* title slide */
+          .reveal .title-slide { text-align: center !important; }
+          .reveal .title-slide .subtitle { font-weight: 300; line-height: 1.4; }
+          .reveal .title-slide .quarto-title-author-name,
+          .reveal .title-slide .author { font-size: 0.8em; }
+          .reveal .title-slide .quarto-title-affiliation,
+          .reveal .title-slide .institute {
+            font-size: 0.5em; opacity: 0.65; margin-top: 1.5em;
+          }
+        </style>
 ---
 
-## The project
+## The project {.s100}
 
 - A one-page portfolio website for Jão & Jota.
-- Built using HTML, CSS and JavaScript.
+- Built with HTML, CSS and JavaScript.
 - Published through GitHub Pages.
 
-**Live website:** iagosaraujoit.github.io/jaoejota
+**Live website:** [iagosaraujoit.github.io/jaoejota](https://iagosaraujoit.github.io/jaoejota)
 
-## Structure of the page
+## Structure of the page {.s100}
 
 - `header`: hero image featuring the names.
 - `nav`: fixed navigation menu.
 - `main`: About, Photo Strip, Portfolio, Media and Contact.
 - `footer`: Instagram link and navigation.
 
-## Design choices — Visual identity & Layout {.smaller}
+## Design choices — Visual identity & Layout {.s80}
 
 - **Dark palette:** all colours defined centrally in `:root` for consistency and easy maintenance.
 
-- **Minimal aesthetic:** a clean visual approach that allows photographs to remain the main focus.
+- **Minimal aesthetic:** a clean visual approach that keeps the photographs as the main focus.
 
 - **Consistent alignment:** one shared side margin across all sections.
 
 - **Single-page structure:** creates continuity between sections and simplifies navigation.
 
-- **Responsive design:** using `flex`, `grid`, `clamp()` and `@media` queries to adapt the layout to different screen sizes.
+- **Responsive design:** `flex`, `grid`, `clamp()` and `@media` queries adapt the layout to different screen sizes.
 
-## Design choices — Content & User experience {.smaller}
+## Design choices — Content & User experience {.s90}
 
-- **Image-focused presentation:** balancing photography with contextual information about the duo, their work and creative process.
+- **Image-focused presentation:** balances photography with context about the duo, their work and creative process.
 
-- **Expandable content:** long texts initially hidden behind "Learn more" buttons, keeping the interface clean.
+- **Expandable content:** long texts stay hidden behind "Learn more" buttons, keeping the interface clean.
 
-- **Project credits:** dedicated space for collaborators, production teams and other contributors.
+- **Project credits:** a dedicated space for collaborators, production teams and other contributors.
 
-- **Instagram integration:** embedded content showcasing examples of their work and media presence.
+- **Instagram integration:** embedded posts showcase examples of their work and media presence.
 
-- **Mobile optimisation:** adjustments to ensure readability, smooth navigation and consistency across devices.
+- **Mobile optimisation:** adjustments ensure readability, smooth navigation and consistency across devices.
 
-## Features — Interactions & Navigation {.smaller}
+## Features — Interactions & Navigation {.s90}
 
-- **Expandable sections:** HTML `<details>` and `<summary>` elements allow visitors to open and close additional content without JavaScript.
+- **Expandable sections:** HTML `<details>` and `<summary>` elements let visitors open and close extra content without JavaScript.
 
-- **Automatic photo strip:** CSS animations create a continuously scrolling photo strip that remains manually scrollable.
+- **Automatic photo strip:** CSS animations create a continuously scrolling strip that can still be scrolled manually.
 
-- **Interactive portfolio:** clicking on project images opens a pop-up window with additional information, descriptions and credits, implemented with JavaScript.
+- **Interactive portfolio:** clicking a project image opens a pop-up with descriptions and credits, built with JavaScript.
 
-- **Instagram embeds:** `<iframe>` integration allows visitors to view and interact with social media content directly on the website.
+- **Instagram embeds:** `<iframe>` integration lets visitors view and interact with social media content directly on the site.
 
-## Workflow — Development process {.smaller}
+## Workflow — Development process {.s90}
 
-- **Planning:** drafted a document containing the texts, content and structural elements intended for the website.
+1. **Planning:** drafted a document with the texts, content and structural elements for the website.
 
-- **Repository:** created a GitHub repository and organised the necessary files and folders.
+2. **Repository:** created a GitHub repository and organised the necessary files and folders.
 
-- **Development:** gradually wrote the code, implemented the planned features and added the content.
+3. **Development:** gradually wrote the code, implemented the planned features and added the content.
 
-- **Version control:** used Git throughout development, following the `pull`, `add`, `commit` and `push` workflow after each update.
+4. **Version control:** used Git throughout, following the `pull`, `add`, `commit` and `push` workflow after each update.
 
-## Workflow — Optimisation & Publishing {.smaller}
+## Workflow — Optimisation & Publishing {.s90}
 
-- **Image optimisation:** resized and compressed photographs using PowerShell, as the original files were too large and negatively affected loading times, particularly on mobile devices.
+5. **Image optimisation:** resized and compressed the photographs using PowerShell, as the original files were too large and slowed loading times, particularly on mobile devices.
 
-- **Testing:** reviewed the website and adjusted its layout and functionality across different screen sizes.
+6. **Testing:** reviewed the website and adjusted its layout and functionality across different screen sizes.
 
-- **Publishing:** deployed the website through GitHub Pages, making it publicly accessible.
+7. **Publishing:** deployed the website through GitHub Pages, making it publicly accessible.
 
-- **Documentation:** prepared this presentation to explain the design choices, features and development process.
+8. **Documentation:** prepared this presentation to explain the design choices, features and development process.
 
-## Use of AI — Research & Development {.smaller}
+## Use of AI — Research & Development {.s80}
 
-- **Code troubleshooting:** ChatGPT and Claude helped identify and solve coding issues whenever website elements or features were not working as expected.
+- **Code troubleshooting:** ChatGPT and Claude helped identify and solve coding issues whenever elements or features did not work as expected.
 
-- **Feature development:** AI tools assisted with implementing features introduced in earlier classes, which I had missed due to my late arrival, as well as functionalities beyond what I remembered learning in class.
+- **Feature development:** AI tools assisted with features introduced in earlier classes, which I missed due to my late arrival, as well as functionalities beyond what I remembered from class.
 
-- **Creative implementation:** AI helped translate my own ideas into working code, including the automatically scrolling photo strip, interactive portfolio pop-ups and expandable sections.
+- **Creative implementation:** AI helped translate my own ideas into working code, including the scrolling photo strip, portfolio pop-ups and expandable sections.
 
-- **Online research:** used to identify articles, publications and media coverage mentioning Jão & Jota.
+- **Online research:** used to identify media coverage mentioning Jão & Jota.
 
-- **Code optimisation:** assisted with practical solutions to improve website performance, particularly image resizing and compression.
+- **Code optimisation:** assisted with image resizing and compression for smoother performance on mobile.
 
-## Examples of AI prompts — Development {.smaller}
+## Examples of AI prompts — Development {.s100}
 
 - "How can I easily resize and compress images using PowerShell to improve website performance on mobile devices?"
 
@@ -104,13 +136,13 @@ format:
 
 - "How can I create expandable 'Learn more' sections that open and close when clicked?"
 
-## Examples of AI prompts — Features & Research {.smaller}
+## Examples of AI prompts — Features & Research {.s100}
 
 - "How can I implement a pop-up window that displays additional project information, descriptions and credits when clicking on portfolio images?"
 
-- "Find online articles and publications that mention or feature Jão & Jota."
+- "Find online publications that mention or feature Jão & Jota."
 
-## What I learned {.smaller}
+## What I learned {.s100}
 
 - How to structure and develop a complete website using HTML, CSS and JavaScript.
 
