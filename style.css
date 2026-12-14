@@ -366,6 +366,35 @@ img {
   margin-top: 0;
 }
 
+
+/* TERRITÓRIOS — Botão Saiba mais */
+.saiba-mais {
+  display: inline-block;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--branco);
+  padding: 0 0 4px;
+  margin-top: 8px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--branco);
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.saiba-mais:hover {
+  opacity: 0.5;
+}
+
+/* Texto expansível de Territórios */
+.territorios-info {
+  margin-top: 20px;
+}
+
+.territorios-info[hidden] {
+  display: none;
+}
+
 .capitulo {
   margin-top: 60px;
 }
