@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+  --r-main-font: 'Inter', sans-serif;
+  --r-heading-font: 'Inter', sans-serif;
+}
+
+.reveal h2 { font-weight: 700; margin-bottom: 0.6em; }
+.reveal .slides section { text-align: left; }
+.reveal .slides section li { margin-bottom: 0.55em; line-height: 1.35; }
+
+/* slide font sizes */
+.reveal .slides section.s100 { font-size: 1em; }
+.reveal .slides section.s90  { font-size: 0.9em; }
+.reveal .slides section.s80  { font-size: 0.8em; }
+
+/* title slide */
+.reveal .title-slide { text-align: center !important; }
+.reveal .title-slide .subtitle { font-weight: 300; }
+.reveal .title-slide .institute { font-size: 0.5em; opacity: 0.65; margin-top: 1.5em; }

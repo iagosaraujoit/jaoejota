@@ -1,57 +1,18 @@
 ---
 title: "Jão & Jota"
-
 subtitle: "Photographers & Creative Directors<br>Portfolio website"
-
 author: "Iago Silva Araujo"
-
 institute: "Final Exam for Web Communication"
 format:
   revealjs:
     theme: dark
+    css: styles.css
     embed-resources: true
-    width: 1280
-    height: 720
     slide-number: true
-        title-slide-attributes:
+    title-slide-attributes:
       data-background-image: "imgs/foto-capa.jpg"
       data-background-size: cover
-      data-background-position: center
-      data-background-color: "#3a3a3a"
       data-background-opacity: "0.35"
-    mainfont: Inter
-    include-in-header:
-      text: |
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-        <style>
-          :root {
-            --r-main-font: 'Inter', sans-serif;
-            --r-heading-font: 'Inter', sans-serif;
-          }
-          .reveal, .reveal h1, .reveal h2, .reveal h3, .reveal .slide-number {
-            font-family: 'Inter', sans-serif;
-          }
-          .reveal h2 { font-weight: 700; margin-bottom: 0.6em; }
-          .reveal .slides section { text-align: left; }
-          .reveal .slides section ul,
-          .reveal .slides section ol { margin-left: 0.2em; }
-          .reveal .slides section li { margin-bottom: 0.55em; line-height: 1.35; }
-          /* slide font sizes */
-          .reveal .slides section.s100 { font-size: 1em; }
-          .reveal .slides section.s90  { font-size: 0.9em; }
-          .reveal .slides section.s80  { font-size: 0.8em; }
-          /* title slide */
-          .reveal .title-slide { text-align: center !important; }
-          .reveal .title-slide .subtitle { font-weight: 300; line-height: 1.4; }
-          .reveal .title-slide .quarto-title-author-name,
-          .reveal .title-slide .author { font-size: 0.8em; }
-          .reveal .title-slide .quarto-title-affiliation,
-          .reveal .title-slide .institute {
-            font-size: 0.5em; opacity: 0.65; margin-top: 1.5em;
-          }
-        </style>
 ---
 
 ## The project {.s100}
@@ -72,18 +33,18 @@ format:
 
 ## The website {.s100}
 
-![Homepage: hero image, navigation menu and title](../imgs/screenshot-1.png){fig-align="center" height="480"}
+![Homepage: hero image, navigation menu and title](imgs/screenshot-1.png){fig-align="center" height="480"}
 
 ## Expandable content {.s100}
 
 :::: {.columns}
 
 ::: {.column width="50%"}
-![“Learn more” closed](../imgs/screenshot-2.png){width="100%"}
+![“Learn more” closed](imgs/screenshot-2.png){width="100%"}
 :::
 
 ::: {.column width="50%"}
-![“Learn more” open](../imgs/screenshot-3.png){width="100%"}
+![“Learn more” open](imgs/screenshot-3.png){width="100%"}
 :::
 
 ::::
