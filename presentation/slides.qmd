@@ -13,6 +13,12 @@ format:
     width: 1280
     height: 720
     slide-number: true
+        title-slide-attributes:
+      data-background-image: "imgs/foto-capa.jpg"
+      data-background-size: cover
+      data-background-position: center
+      data-background-color: "#3a3a3a"
+      data-background-opacity: "0.35"
     mainfont: Inter
     include-in-header:
       text: |
@@ -64,6 +70,24 @@ format:
 - `main`: About, Photo Strip, Portfolio, Media and Contact.
 - `footer`: Instagram link and navigation.
 
+## The website {.s100}
+
+![Homepage: hero image, navigation menu and title](../imgs/screenshot-1.png){fig-align="center" height="480"}
+
+## Expandable content {.s100}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+![“Learn more” closed](../imgs/screenshot-2.png){width="100%"}
+:::
+
+::: {.column width="50%"}
+![“Learn more” open](../imgs/screenshot-3.png){width="100%"}
+:::
+
+::::
+
 ## Design choices - Visual identity & Layout {.s80}
 
 - **Dark palette:** all colours defined centrally in `:root` for consistency and easy maintenance.
@@ -92,7 +116,7 @@ format:
 
 - **Expandable sections:** HTML `<details>` and `<summary>` elements let visitors open and close extra content without JavaScript.
 
-- **Automatic photo strip:** JavaScript moves the strip slowly by itself, and visitors can also drag it with the mouse or swipe it on a phone.
+- **Automatic photo strip:** a short JavaScript timer moves the strip by itself, and it pauses while the visitor is using it.
 
 - **Interactive portfolio:** clicking a project image opens a pop-up with the description and credits, built with JavaScript. Instagram handles become links automatically.
 
@@ -112,7 +136,7 @@ format:
 
 5. **Image optimisation:** resized and compressed the photographs using PowerShell, as the original files were too large and slowed loading times, particularly on mobile devices.
 
-6. **Testing:** reviewed the website and adjusted its layout and functionality across different screen sizes.
+6. **Testing:** reviewed the website on different screen sizes, validated the HTML with the W3C Nu HTML Checker, fixed every error it reported (spaces in file names, invalid description lists and an empty image source) and checked the browser console for errors.
 
 7. **Publishing:** deployed the website through GitHub Pages, making it publicly accessible.
 
@@ -176,6 +200,25 @@ body {
   color: var(--white);
 }
 ```
+
+## Code example — the pop-up (simplified) {.s80}
+
+```javascript
+function openModal(photo) {
+  const project = photo.closest('.project');
+  const info = project.querySelector('.project-info');
+
+  modalPhoto.src = photo.src;
+  modalTitle.textContent = project.querySelector('.project-title').textContent;
+  modalText.innerHTML = linkInstagramHandles(info.innerHTML);
+
+  modal.classList.add('open');
+}
+```
+
+- `closest()` finds the project that contains the clicked photo.
+- The hidden text and credits are copied into the pop-up.
+- The class `open` makes the pop-up visible (CSS `display: flex`).
 
 Changing one value changes the whole site.
 
