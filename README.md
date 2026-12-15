@@ -22,10 +22,16 @@ Sections:
 
 ## Built with
 
-- HTML (semantic tags: `header`, `nav`, `main`, `section`, `article`, `footer`, `details`)
-- CSS (custom properties, flexbox, grid, media queries)
-- JavaScript (menu on scroll, photo window with credits, photo strip)
-- Embedded Instagram posts (`iframe`)
+- HTML 
+- CSS 
+- JavaScript 
+
+## Resources
+
+- [Bootstrap Icons](https://icons.getbootstrap.com/) (Instagram icon only)
+- [Google Fonts](https://fonts.google.com/): Inter typeface
+- Instagram embeds
+- Presentation built with [Quarto](https://quarto.org/) and Reveal.js
 
 ## Structure
 
@@ -43,7 +49,7 @@ AI tools (ChatGPT and Claude) were used as support during development, mainly fo
 
 ## Author
 
-Iago Silva Araujo, MA COM.
+Iago Araujo, MA COM.
 
 ## Licence
 
