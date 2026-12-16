@@ -146,7 +146,6 @@ format:
 </details>
 ```
 
-The browser opens and closes the content by itself, with no JavaScript.
 
 ## Code example - colours in one place {.s90}
 
