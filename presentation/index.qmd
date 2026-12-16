@@ -61,7 +61,7 @@ format:
 
 - **Responsive design:** `flex`, `grid`, `clamp()` and `@media` queries adapt the layout to different screen sizes.
 
-## Design choices - Content & User experience {.s90}
+## Design choices - Content & User experience {.s80}
 
 - **Image-focused presentation:** balances photography with context about the duo, their work and creative process.
 
@@ -93,7 +93,7 @@ format:
 
 4. **Version control:** used Git throughout, following the `pull`, `add`, `commit` and `push` workflow after each update.
 
-## Workflow - Optimisation & Publishing {.s90}
+## Workflow - Optimisation & Publishing {.s80}
 
 5. **Image optimisation:** resized and compressed the photographs using PowerShell, as the original files were too large and slowed loading times, particularly on mobile devices.
 
@@ -115,7 +115,7 @@ format:
 
 - **Code optimisation:** assisted with image resizing and compression for smoother performance on mobile.
 
-## Examples of AI prompts - Development {.s100}
+## Examples of AI prompts - Development {.s90}
 
 - "How can I easily resize and compress images using PowerShell to improve website performance on mobile devices?"
 
@@ -177,13 +177,7 @@ function openModal(photo) {
 }
 ```
 
-- `closest()` finds the project that contains the clicked photo.
-- The hidden text and credits are copied into the pop-up.
-- The class `open` makes the pop-up visible (CSS `display: flex`).
-
-Changing one value changes the whole site.
-
-## What I learned {.s100}
+## What I learned {.s90}
 
 - How to structure and develop a complete website using HTML, CSS and JavaScript.
 
