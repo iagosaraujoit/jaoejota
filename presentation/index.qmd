@@ -6,7 +6,7 @@ institute: "Final Exam for Web Communication"
 format:
   revealjs:
     theme: dark
-    css: styles.css
+    css: style.css
     embed-resources: true
     slide-number: true
     title-slide-attributes:
